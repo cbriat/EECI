@@ -86,3 +86,31 @@ and a companion Jupyter notebook.
 | 16 | Leaky AIC scaling strategies | 1 |
 | 17 | AIC adaptation (4 scenarios) | 4 |
 | 18 | AIC vs AIRC (rein controller) | 2 |
+
+## How to cite
+
+You may reuse these figures, slides and scripts, including in your own courses and talks, as long as you
+cite them. Please cite:
+
+> Corentin Briat, *Biological Control Systems*, EECI course: figures, slides and scripts (2026).
+> https://github.com/cbriat/EECI
+
+```bibtex
+@misc{briat_eeci_course,
+  author       = {Briat, Corentin},
+  title        = {Biological Control Systems: {EECI} course figures, slides and scripts},
+  year         = {2026},
+  howpublished = {\url{https://github.com/cbriat/EECI}}
+}
+```
+
+GitHub's "Cite this repository" button gives the same citation from [CITATION.cff](CITATION.cff).
+
+## License and credits
+
+<a href="https://github.com/cbriat"><img src="https://raw.githubusercontent.com/cbriat/cbriat/HEAD/logos/svg/t1e-seal-indigo.svg" width="64" height="64" align="right" alt="CB seal"></a>
+
+Copyright (c) 2026 Corentin Briat. The figures, slides and scripts are licensed under the
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE): you may share and adapt
+them, including in your own teaching, provided you give appropriate credit (cite them as above), link to
+the license and indicate if changes were made.

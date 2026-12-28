@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you reuse these figures, slides or scripts, please cite them as below."
+title: "Biological Control Systems: EECI course figures, slides and scripts"
+authors:
+  - family-names: Briat
+    given-names: Corentin
+    orcid: "https://orcid.org/0000-0003-1822-2683"
+date-released: "2026-06-12"
+license: CC-BY-4.0
+repository-code: "https://github.com/cbriat/EECI"
+type: software
